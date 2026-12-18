@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.fireflydrift",
+  "appName": "Firefly Drift",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0b1624" }
+}
